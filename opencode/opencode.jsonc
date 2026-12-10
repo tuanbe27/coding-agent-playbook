@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Custom OpenAI-compatible providers.
+  // Built-in providers (DeepSeek, OpenRouter, Alibaba/Qwen, ...) need no entry here:
+  // run `opencode auth login` and pick them from the list.
+  "provider": {
+    "fpt": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "FPT AI",
+      "options": {
+        "baseURL": "https://token-api.fpt.ai/v1",
+        // Never paste the key here: it is read from the environment.
+        "apiKey": "{env:FPT_API_KEY}"
+      },
+      "models": {
+        "VN:DeepSeek-V4.1-Flash": {
+          "name": "VN:DeepSeek-V4.1-Flash (FPT)",
+          "limit": { "context": 1000000, "output": 32000 }
+        }
+      }
+    }
+  },
+
+  "model": "fpt/VN:DeepSeek-V4.1-Flash"
+}
