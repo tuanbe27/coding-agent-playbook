@@ -80,6 +80,11 @@ Real work, not a fixed eval task, so compare models only on tickets of similar w
 | 2026-12-16 | P44-2 (web #57: Data Systems, 7 pages, 28 drills) | local, queue 16/12 | GPT | 9 | 0 | – | yes (CI build + visual green; BigQuery numbers labelled as examples, Apache/TSL boundary matches Lab 6 ADR) | sidebar change makes 52/208 visual pairs differ, node positions Δ0 |
 | 2026-12-16 | P45-1 (backend-atlas #35: Lab 13 trace fixtures) | local, queue 16/12 | GPT | 8 | 1 (reviewer removed four Lab 12 test.todo after the owner dropped the Lab 12 replay) | – | yes (4 fixtures byte-identical to artifact; two recordings identical after removing run metadata) | refused to export Lab 12 payloads already present in public tests — third refusal of this kind (P36-1, P38-1) |
 | 2026-12-16 | P45-2 (web #58: Lab 13 replay) | local, queue 16/12 | GPT | 8 | 1 (reviewer removed Lab 12 TODOs, merged main after #57) | – | yes (85/85 after rebuild; CI build + visual green) | Lab 12 half not delivered; scope reduced by owner decision |
+| 2026-12-17 | P46-1 (backend-atlas #36: Lab 15 replication-ids D1–D8) | local, queue 17/12 | GPT | 9.5 | 0 | – | yes (real streaming replica via pg_basebackup + standby.signal; check-red requires a failing Jest run 8/8; 80/80 over 10 runs) | none significant |
+| 2026-12-17 | P46-2 (web #61: 3 Data Systems lessons) | local, queue 17/12 | GPT | 9 | 0 | – | yes (CI + VPS visual green; contrast issue caught and fixed) | none significant |
+| 2026-12-17 | P47-1 (backend-atlas #37: Lab 16 realtime-delivery R1–R8) | local, queue 17/12 | GPT | 9.5 | 1 (reviewer resolved README lab-table conflict with #36) | – | yes (8/8 red then 80/80; R6 HMAC labelled simulated as allowed) | none significant |
+| 2026-12-17 | P47-2 (web #62: APIs & Delivery, 6 lessons) | local, queue 17/12 | GPT | 8.5 | 1 (reviewer merged main after #61/#63: lesson index, worker route, lessons test) | – | yes (90/90 locally after merge; nav order test) | report first said no red run, then corrected itself |
+| 2026-12-17 | P48 (web #63: Interview Prep in /library) | local, queue 17/12 | GPT | 9 | 0 | – | yes (5 sample answers and 5 CV lines verbatim; follow-ups general, not first-person claims; leak test with control) | 1/232 visual pair off by 202 px under threshold, cause unknown |
 
 ## Next runs to try
 
