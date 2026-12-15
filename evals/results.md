@@ -76,6 +76,10 @@ Real work, not a fixed eval task, so compare models only on tickets of similar w
 | 2026-12-15 | P42-1 (backend-atlas #33: Lab 10/11 trace fixtures from CI artifacts) | local worktree, overnight queue | GPT | 8 | 1 (reviewer added the cross-tenant id to Lab 11 T1, re-recorded az-bola from CI run 49507131608) | – | yes (fixtures byte-identical to artifact) | agent reported the T1 gap honestly instead of papering over it |
 | 2026-12-15 | P42-2 (web #55: Lab 10/11 replay) | local worktree, overnight queue | GPT | 8.5 | 1 (reviewer synced 9b5a23b, narrated other-shop, scoped the no-TS-change check to the lab path) | – | yes (CI build + visual green) | repo-wide '*.ts' check would block any later lab change |
 | 2026-12-15 | P43 (web #56: System Design Cases, 6 pages) | local worktree, overnight queue | GPT | 9 | 0 | – | yes (CI build + visual green) | only skimmed |
+| 2026-12-16 | P44-1 (backend-atlas #34: Lab 14 change-streams S1–S8) | local, queue 16/12 | GPT | 9.5 | 0 | – | yes (red run 8/8 failing, then 80/80 over 10 runs; S8 is a real oplog rollover with --oplogSize 8 and MongoDB error 286, refuses to pass if rollover is not confirmed) | none significant |
+| 2026-12-16 | P44-2 (web #57: Data Systems, 7 pages, 28 drills) | local, queue 16/12 | GPT | 9 | 0 | – | yes (CI build + visual green; BigQuery numbers labelled as examples, Apache/TSL boundary matches Lab 6 ADR) | sidebar change makes 52/208 visual pairs differ, node positions Δ0 |
+| 2026-12-16 | P45-1 (backend-atlas #35: Lab 13 trace fixtures) | local, queue 16/12 | GPT | 8 | 1 (reviewer removed four Lab 12 test.todo after the owner dropped the Lab 12 replay) | – | yes (4 fixtures byte-identical to artifact; two recordings identical after removing run metadata) | refused to export Lab 12 payloads already present in public tests — third refusal of this kind (P36-1, P38-1) |
+| 2026-12-16 | P45-2 (web #58: Lab 13 replay) | local, queue 16/12 | GPT | 8 | 1 (reviewer removed Lab 12 TODOs, merged main after #57) | – | yes (85/85 after rebuild; CI build + visual green) | Lab 12 half not delivered; scope reduced by owner decision |
 
 ## Next runs to try
 
