@@ -92,6 +92,7 @@ Real work, not a fixed eval task, so compare models only on tickets of similar w
 | 2026-12-18 | P51 (web #66: 3 System Design Cases) | local, queue 18/12 | GPT | 9 | 0 | – | yes (8 sections each, links valid, OWNER unfilled) | 3/232 visual pairs off by ≤202 px under threshold |
 | 2026-12-19 | P52 (web #67: 3 CI/CD lessons in Ops Toolbox) | local, queue 19/12 | GPT | 7.5 | 1 (reviewer reverted the VPS → VM rename across 8 files and narrowed the leak scan to runner names and the Access domain) | – | yes (97/97 locally after revert; CI + VPS visual green) | renamed a public Tech Decision title and glossary term to satisfy an over-broad scan in the ticket (ticket's fault for listing 'vps'; agent should have flagged it instead) |
 | 2026-12-19 | P53 (web #68: /library/plan and /library/review) | local, queue 19/12 | GPT | 9 | 0 | – | yes (100/100 locally after merging #67; routes behind the same Access branch; seeded review) | none significant |
+| 2026-12-20 | P54 (web #70: /library/interview self-intro, STAR, situational, pushback + Interview review filter) | local, queue 20/12 | GPT | 9.5 | 0 | – | yes (CI + VPS visual green; red 3/3 on test-only commit; leak control caught; reviewer checked every first-person self-intro claim against CV notes, all supported; 62 OWNER slots; no duplicate follow-ups; all reading links exist) | none significant |
 
 ## Next runs to try
 
