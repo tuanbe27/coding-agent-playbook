@@ -90,6 +90,8 @@ Real work, not a fixed eval task, so compare models only on tickets of similar w
 | 2026-12-18 | P50-1 (backend-atlas #39: Lab 18 scale-out S1–S8) | local, queue 18/12 | GPT | 6.5 | 3 (reviewer added the lab workflow; fixed S8 pool timeout that failed green and red runs; added the S2 red profile) | – | after review (8/8 red verified, 10/10 green, S8 cpuGain 2.5–3.0 vs dbGain ~1.35) | misread 'do not change runs-on' as 'do not add a workflow', so Lab 18 never ran in CI; S8 test bug; S2 red left as todo |
 | 2026-12-18 | P50-2 (web #65: Scaling, 5 lessons) | local, queue 18/12 | GPT | 8.5 | 1 (reviewer merged #64 into it: nav order Observability → Scaling → Ops Toolbox across 15 files) | – | yes (96/96 locally after merge) | runtime numbers written before Lab 18 had run |
 | 2026-12-18 | P51 (web #66: 3 System Design Cases) | local, queue 18/12 | GPT | 9 | 0 | – | yes (8 sections each, links valid, OWNER unfilled) | 3/232 visual pairs off by ≤202 px under threshold |
+| 2026-12-19 | P52 (web #67: 3 CI/CD lessons in Ops Toolbox) | local, queue 19/12 | GPT | 7.5 | 1 (reviewer reverted the VPS → VM rename across 8 files and narrowed the leak scan to runner names and the Access domain) | – | yes (97/97 locally after revert; CI + VPS visual green) | renamed a public Tech Decision title and glossary term to satisfy an over-broad scan in the ticket (ticket's fault for listing 'vps'; agent should have flagged it instead) |
+| 2026-12-19 | P53 (web #68: /library/plan and /library/review) | local, queue 19/12 | GPT | 9 | 0 | – | yes (100/100 locally after merging #67; routes behind the same Access branch; seeded review) | none significant |
 
 ## Next runs to try
 
