@@ -85,6 +85,11 @@ Real work, not a fixed eval task, so compare models only on tickets of similar w
 | 2026-12-17 | P47-1 (backend-atlas #37: Lab 16 realtime-delivery R1–R8) | local, queue 17/12 | GPT | 9.5 | 1 (reviewer resolved README lab-table conflict with #36) | – | yes (8/8 red then 80/80; R6 HMAC labelled simulated as allowed) | none significant |
 | 2026-12-17 | P47-2 (web #62: APIs & Delivery, 6 lessons) | local, queue 17/12 | GPT | 8.5 | 1 (reviewer merged main after #61/#63: lesson index, worker route, lessons test) | – | yes (90/90 locally after merge; nav order test) | report first said no red run, then corrected itself |
 | 2026-12-17 | P48 (web #63: Interview Prep in /library) | local, queue 17/12 | GPT | 9 | 0 | – | yes (5 sample answers and 5 CV lines verbatim; follow-ups general, not first-person claims; leak test with control) | 1/232 visual pair off by 202 px under threshold, cause unknown |
+| 2026-12-18 | P49-1 (backend-atlas #38: Lab 17 ops-configs O1–O8) | local, queue 18/12 | GPT | 9 | 1 (reviewer resolved README lab-table conflict) | – | yes (real Redis/Postgres/Nginx configs, wrong vs right side by side; 80/80 over 10 runs) | none significant |
+| 2026-12-18 | P49-2 (web #64: Ops Toolbox, 6 lessons) | local, queue 18/12 | GPT | 9 | 1 (reviewer merged main after #66) | – | yes (CI + VPS visual green; 93/93 locally after merge) | none significant |
+| 2026-12-18 | P50-1 (backend-atlas #39: Lab 18 scale-out S1–S8) | local, queue 18/12 | GPT | 6.5 | 3 (reviewer added the lab workflow; fixed S8 pool timeout that failed green and red runs; added the S2 red profile) | – | after review (8/8 red verified, 10/10 green, S8 cpuGain 2.5–3.0 vs dbGain ~1.35) | misread 'do not change runs-on' as 'do not add a workflow', so Lab 18 never ran in CI; S8 test bug; S2 red left as todo |
+| 2026-12-18 | P50-2 (web #65: Scaling, 5 lessons) | local, queue 18/12 | GPT | 8.5 | 1 (reviewer merged #64 into it: nav order Observability → Scaling → Ops Toolbox across 15 files) | – | yes (96/96 locally after merge) | runtime numbers written before Lab 18 had run |
+| 2026-12-18 | P51 (web #66: 3 System Design Cases) | local, queue 18/12 | GPT | 9 | 0 | – | yes (8 sections each, links valid, OWNER unfilled) | 3/232 visual pairs off by ≤202 px under threshold |
 
 ## Next runs to try
 
